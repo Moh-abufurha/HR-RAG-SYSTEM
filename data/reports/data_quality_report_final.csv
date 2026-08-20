@@ -1,0 +1,116 @@
+﻿filename,page,content_type,table_index,rows,columns,word_count,total_cells,empty_cells,empty_ratio,extraction_signal,source_quality,final_status,final_action,review_notes
+acceptable-use-policy.pdf,1,text,,,,219,,,,OK,NOT_REVIEWED,PASS,KEEP,Normal text page. No table detected.
+acceptable-use-policy.pdf,2,text,,,,226,,,,OK,NOT_REVIEWED,PASS,KEEP,Normal text page. No table detected.
+acceptable-use-policy.pdf,3,text,,,,247,,,,OK,NOT_REVIEWED,PASS,KEEP,Normal text page. No table detected.
+acceptable-use-policy.pdf,4,text,,,,281,,,,OK,NOT_REVIEWED,PASS,KEEP,Normal text page. No table detected.
+acceptable-use-policy.pdf,5,text,,,,281,,,,OK,NOT_REVIEWED,PASS,KEEP,Normal text page. No table detected.
+acceptable-use-policy.pdf,6,table,1.0,5.0,2.0,223,10.0,0.0,0.0,OK,POOR,FAIL,EXCLUDE_TABLE,Visual review: source table itself truncates Approved Storage text at the right edge; values are incomplete.
+acceptable-use-policy.pdf,7,text,,,,199,,,,OK,NOT_REVIEWED,PASS,KEEP,Normal text page. No table detected.
+acceptable-use-policy.pdf,8,text,,,,191,,,,OK,NOT_REVIEWED,PASS,KEEP,Normal text page. No table detected.
+acceptable-use-policy.pdf,9,text,,,,137,,,,OK,NOT_REVIEWED,PASS,KEEP,Normal text page. No table detected.
+benefits-overview.pdf,1,table,1.0,4.0,5.0,238,20.0,0.0,0.0,OK,POOR,FAIL,EXCLUDE_TABLE,Visual review: source table has overlapping columns and truncated deductible / out-of-pocket values.
+benefits-overview.pdf,2,table,1.0,6.0,2.0,226,12.0,0.0,0.0,OK,POOR,FAIL,EXCLUDE_TABLE,Visual review: source dental-benefits table contains overlapping and truncated cell text.
+benefits-overview.pdf,2,table,2.0,5.0,2.0,226,10.0,0.0,0.0,OK,POOR,FAIL,EXCLUDE_TABLE,Visual review: source vision-benefits table contains truncated coverage text.
+benefits-overview.pdf,3,text,,,,224,,,,OK,NOT_REVIEWED,PASS,KEEP,Normal text page. No table detected.
+benefits-overview.pdf,4,text,,,,227,,,,OK,NOT_REVIEWED,PASS,KEEP,Normal text page. No table detected.
+benefits-overview.pdf,5,text,,,,195,,,,OK,NOT_REVIEWED,PASS,KEEP,Normal text page. No table detected.
+benefits-overview.pdf,6,text,,,,241,,,,OK,NOT_REVIEWED,PASS,KEEP,Normal text page. No table detected.
+benefits-overview.pdf,7,table,1.0,11.0,4.0,191,44.0,28.0,0.636,SUSPICIOUS,POOR,FAIL,EXCLUDE_TABLE,"Visual review: source eligibility table has many blank cells, so key eligibility values are missing."
+benefits-overview.pdf,8,text,,,,71,,,,OK,NOT_REVIEWED,PASS,KEEP,Normal text page. No table detected.
+code-of-conduct.pdf,1,text,,,,217,,,,OK,NOT_REVIEWED,PASS,KEEP,Normal text page. No table detected.
+code-of-conduct.pdf,2,text,,,,217,,,,OK,NOT_REVIEWED,PASS,KEEP,Normal text page. No table detected.
+code-of-conduct.pdf,3,text,,,,278,,,,OK,NOT_REVIEWED,PASS,KEEP,Normal text page. No table detected.
+code-of-conduct.pdf,4,text,,,,264,,,,OK,NOT_REVIEWED,PASS,KEEP,Normal text page. No table detected.
+code-of-conduct.pdf,5,text,,,,230,,,,OK,NOT_REVIEWED,PASS,KEEP,Normal text page. No table detected.
+code-of-conduct.pdf,6,text,,,,211,,,,OK,NOT_REVIEWED,PASS,KEEP,Normal text page. No table detected.
+code-of-conduct.pdf,7,text,,,,245,,,,OK,NOT_REVIEWED,PASS,KEEP,Normal text page. No table detected.
+code-of-conduct.pdf,8,text,,,,174,,,,OK,NOT_REVIEWED,PASS,KEEP,Normal text page. No table detected.
+expense-reimbursement-policy.pdf,1,table,1.0,5.0,2.0,218,10.0,0.0,0.0,OK,POOR,FAIL,EXCLUDE_TABLE,Visual review: source approval-threshold table truncates approval roles in multiple rows.
+expense-reimbursement-policy.pdf,2,table,1.0,6.0,2.0,251,12.0,0.0,0.0,OK,POOR,FAIL,EXCLUDE_TABLE,Visual review: source ground-transportation table truncates guideline text in several rows.
+expense-reimbursement-policy.pdf,2,table,2.0,4.0,3.0,251,12.0,0.0,0.0,OK,GOOD,PASS,KEEP,"Visual review: meal reimbursement table is complete, aligned, and readable."
+expense-reimbursement-policy.pdf,3,text,,,,188,,,,OK,NOT_REVIEWED,PASS,KEEP,Normal text page. No table detected.
+expense-reimbursement-policy.pdf,4,text,,,,215,,,,OK,NOT_REVIEWED,PASS,KEEP,Normal text page. No table detected.
+expense-reimbursement-policy.pdf,5,text,,,,209,,,,OK,NOT_REVIEWED,PASS,KEEP,Normal text page. No table detected.
+expense-reimbursement-policy.pdf,6,text,,,,179,,,,OK,NOT_REVIEWED,PASS,KEEP,Normal text page. No table detected.
+holiday-schedule.pdf,1,table,1.0,13.0,4.0,230,52.0,0.0,0.0,OK,GOOD,PASS,KEEP,"Visual review: holiday table is complete, aligned, and readable."
+holiday-schedule.pdf,2,text,,,,294,,,,OK,NOT_REVIEWED,PASS,KEEP,Normal text page. No table detected.
+holiday-schedule.pdf,3,text,,,,292,,,,OK,NOT_REVIEWED,PASS,KEEP,Normal text page. No table detected.
+holiday-schedule.pdf,4,text,,,,138,,,,OK,NOT_REVIEWED,PASS,KEEP,Normal text page. No table detected.
+information-security-policy.pdf,1,table,1.0,5.0,4.0,221,20.0,0.0,0.0,OK,POOR,FAIL,EXCLUDE_TABLE,Visual review: source data-classification table has overlapping/truncated text across multiple columns.
+information-security-policy.pdf,2,text,,,,239,,,,OK,NOT_REVIEWED,PASS,KEEP,Normal text page. No table detected.
+information-security-policy.pdf,3,text,,,,302,,,,OK,NOT_REVIEWED,PASS,KEEP,Normal text page. No table detected.
+information-security-policy.pdf,4,text,,,,257,,,,OK,NOT_REVIEWED,PASS,KEEP,Normal text page. No table detected.
+information-security-policy.pdf,5,text,,,,265,,,,OK,NOT_REVIEWED,PASS,KEEP,Normal text page. No table detected.
+information-security-policy.pdf,6,text,,,,224,,,,OK,NOT_REVIEWED,PASS,KEEP,Normal text page. No table detected.
+information-security-policy.pdf,7,table,1.0,5.0,3.0,193,15.0,0.0,0.0,OK,POOR,FAIL,EXCLUDE_TABLE,Visual review: source training table has overlapping text in Training/Frequency cells.
+information-security-policy.pdf,8,text,,,,116,,,,OK,NOT_REVIEWED,PASS,KEEP,Normal text page. No table detected.
+onboarding-guide.pdf,1,text,,,,286,,,,OK,NOT_REVIEWED,PASS,KEEP,Normal text page. No table detected.
+onboarding-guide.pdf,2,table,1.0,9.0,3.0,233,27.0,0.0,0.0,OK,POOR,FAIL,EXCLUDE_TABLE,Visual review: source Day 1 schedule has overlapping/truncated Activity and Led By text.
+onboarding-guide.pdf,3,table,1.0,6.0,3.0,262,18.0,0.0,0.0,OK,POOR,FAIL,EXCLUDE_TABLE,Visual review: source training table has overlapping/truncated Training and Duration text.
+onboarding-guide.pdf,4,text,,,,205,,,,OK,NOT_REVIEWED,PASS,KEEP,Normal text page. No table detected.
+onboarding-guide.pdf,5,table,1.0,9.0,3.0,232,27.0,0.0,0.0,OK,POOR,FAIL,EXCLUDE_TABLE,Visual review: source tools table has overlapping/truncated Purpose and Access text.
+onboarding-guide.pdf,5,table,2.0,7.0,3.0,232,21.0,0.0,0.0,OK,POOR,FAIL,EXCLUDE_TABLE,Visual review: source team-access table has overlap/truncation in some Teams/Access cells.
+onboarding-guide.pdf,6,table,1.0,4.0,2.0,226,8.0,0.0,0.0,OK,GOOD,PASS,KEEP,"Visual review: meeting-frequency table is complete, aligned, and readable."
+onboarding-guide.pdf,6,table,2.0,8.0,4.0,226,32.0,0.0,0.0,OK,POOR,FAIL,EXCLUDE_TABLE,Visual review: source contacts table has overlapping Email/Extension text in some rows.
+onboarding-guide.pdf,7,text,,,,168,,,,OK,NOT_REVIEWED,PASS,KEEP,Normal text page. No table detected.
+performance-review-policy.pdf,1,text,,,,219,,,,OK,NOT_REVIEWED,PASS,KEEP,Normal text page. No table detected.
+performance-review-policy.pdf,2,table,1.0,6.0,3.0,218,18.0,0.0,0.0,OK,POOR,FAIL,EXCLUDE_TABLE,Visual review: source rating-description table truncates description text at the right edge.
+performance-review-policy.pdf,2,table,2.0,6.0,2.0,218,12.0,0.0,0.0,OK,GOOD,PASS,KEEP,"Visual review: recommended-distribution table is complete, aligned, and readable."
+performance-review-policy.pdf,3,table,1.0,6.0,2.0,215,12.0,0.0,0.0,OK,GOOD,PASS,KEEP,"Visual review: merit-increase table is complete, aligned, and readable."
+performance-review-policy.pdf,4,text,,,,268,,,,OK,NOT_REVIEWED,PASS,KEEP,Normal text page. No table detected.
+performance-review-policy.pdf,5,text,,,,289,,,,OK,NOT_REVIEWED,PASS,KEEP,Normal text page. No table detected.
+performance-review-policy.pdf,6,table,1.0,8.0,2.0,187,16.0,0.0,0.0,OK,POOR,FAIL,EXCLUDE_TABLE,Visual review: source review-calendar table truncates activity text in several rows.
+performance-review-policy.pdf,7,text,,,,149,,,,OK,NOT_REVIEWED,PASS,KEEP,Normal text page. No table detected.
+pto-and-leave-policy.pdf,1,table,1.0,5.0,3.0,238,15.0,0.0,0.0,OK,GOOD,PASS,KEEP,"Visual review: PTO accrual table is complete, aligned, and readable."
+pto-and-leave-policy.pdf,2,text,,,,337,,,,OK,NOT_REVIEWED,PASS,KEEP,Normal text page. No table detected.
+pto-and-leave-policy.pdf,3,text,,,,298,,,,OK,NOT_REVIEWED,PASS,KEEP,Normal text page. No table detected.
+pto-and-leave-policy.pdf,4,text,,,,264,,,,OK,NOT_REVIEWED,PASS,KEEP,Normal text page. No table detected.
+pto-and-leave-policy.pdf,5,text,,,,279,,,,OK,NOT_REVIEWED,PASS,KEEP,Normal text page. No table detected.
+pto-and-leave-policy.pdf,6,text,,,,133,,,,OK,NOT_REVIEWED,PASS,KEEP,Normal text page. No table detected.
+public_counsel_employee_handbook.pdf,1,text,,,,127,,,,OK,NOT_REVIEWED,PASS,KEEP,Normal text page. No table detected.
+public_counsel_employee_handbook.pdf,2,text,,,,133,,,,OK,NOT_REVIEWED,PASS,KEEP,Normal text page. No table detected.
+public_counsel_employee_handbook.pdf,3,text,,,,173,,,,OK,NOT_REVIEWED,PASS,KEEP,Normal text page. No table detected.
+public_counsel_employee_handbook.pdf,4,text,,,,176,,,,OK,NOT_REVIEWED,PASS,KEEP,Normal text page. No table detected.
+public_counsel_employee_handbook.pdf,5,text,,,,426,,,,OK,NOT_REVIEWED,PASS,KEEP,Normal text page. No table detected.
+public_counsel_employee_handbook.pdf,6,text,,,,466,,,,OK,NOT_REVIEWED,PASS,KEEP,Normal text page. No table detected.
+public_counsel_employee_handbook.pdf,7,text,,,,463,,,,OK,NOT_REVIEWED,PASS,KEEP,Normal text page. No table detected.
+public_counsel_employee_handbook.pdf,8,text,,,,464,,,,OK,NOT_REVIEWED,PASS,KEEP,Normal text page. No table detected.
+public_counsel_employee_handbook.pdf,9,text,,,,427,,,,OK,NOT_REVIEWED,PASS,KEEP,Normal text page. No table detected.
+public_counsel_employee_handbook.pdf,10,text,,,,442,,,,OK,NOT_REVIEWED,PASS,KEEP,Normal text page. No table detected.
+public_counsel_employee_handbook.pdf,11,text,,,,564,,,,OK,NOT_REVIEWED,PASS,KEEP,Normal text page. No table detected.
+public_counsel_employee_handbook.pdf,12,text,,,,463,,,,OK,NOT_REVIEWED,PASS,KEEP,Normal text page. No table detected.
+public_counsel_employee_handbook.pdf,13,text,,,,344,,,,OK,NOT_REVIEWED,PASS,KEEP,Normal text page. No table detected.
+public_counsel_employee_handbook.pdf,14,text,,,,375,,,,OK,NOT_REVIEWED,PASS,KEEP,Normal text page. No table detected.
+public_counsel_employee_handbook.pdf,15,text,,,,451,,,,OK,NOT_REVIEWED,PASS,KEEP,Normal text page. No table detected.
+public_counsel_employee_handbook.pdf,16,text,,,,472,,,,OK,NOT_REVIEWED,PASS,KEEP,Normal text page. No table detected.
+public_counsel_employee_handbook.pdf,17,text,,,,409,,,,OK,NOT_REVIEWED,PASS,KEEP,Normal text page. No table detected.
+public_counsel_employee_handbook.pdf,18,text,,,,486,,,,OK,NOT_REVIEWED,PASS,KEEP,Normal text page. No table detected.
+public_counsel_employee_handbook.pdf,19,text,,,,496,,,,OK,NOT_REVIEWED,PASS,KEEP,Normal text page. No table detected.
+public_counsel_employee_handbook.pdf,20,text,,,,501,,,,OK,NOT_REVIEWED,PASS,KEEP,Normal text page. No table detected.
+public_counsel_employee_handbook.pdf,21,text,,,,499,,,,OK,NOT_REVIEWED,PASS,KEEP,Normal text page. No table detected.
+public_counsel_employee_handbook.pdf,22,text,,,,494,,,,OK,NOT_REVIEWED,PASS,KEEP,Normal text page. No table detected.
+public_counsel_employee_handbook.pdf,23,text,,,,545,,,,OK,NOT_REVIEWED,PASS,KEEP,Normal text page. No table detected.
+public_counsel_employee_handbook.pdf,24,text,,,,454,,,,OK,NOT_REVIEWED,PASS,KEEP,Normal text page. No table detected.
+public_counsel_employee_handbook.pdf,25,text,,,,527,,,,OK,NOT_REVIEWED,PASS,KEEP,Normal text page. No table detected.
+public_counsel_employee_handbook.pdf,26,text,,,,405,,,,OK,NOT_REVIEWED,PASS,KEEP,Normal text page. No table detected.
+public_counsel_employee_handbook.pdf,27,text,,,,439,,,,OK,NOT_REVIEWED,PASS,KEEP,Normal text page. No table detected.
+public_counsel_employee_handbook.pdf,28,text,,,,416,,,,OK,NOT_REVIEWED,PASS,KEEP,Normal text page. No table detected.
+public_counsel_employee_handbook.pdf,29,text,,,,436,,,,OK,NOT_REVIEWED,PASS,KEEP,Normal text page. No table detected.
+public_counsel_employee_handbook.pdf,30,text,,,,509,,,,OK,NOT_REVIEWED,PASS,KEEP,Normal text page. No table detected.
+public_counsel_employee_handbook.pdf,31,text,,,,336,,,,OK,NOT_REVIEWED,PASS,KEEP,Normal text page. No table detected.
+public_counsel_employee_handbook.pdf,32,text,,,,363,,,,OK,NOT_REVIEWED,PASS,KEEP,Normal text page. No table detected.
+public_counsel_employee_handbook.pdf,33,text,,,,386,,,,OK,NOT_REVIEWED,PASS,KEEP,Normal text page. No table detected.
+public_counsel_employee_handbook.pdf,34,text,,,,405,,,,OK,NOT_REVIEWED,PASS,KEEP,Normal text page. No table detected.
+public_counsel_employee_handbook.pdf,35,text,,,,278,,,,OK,NOT_REVIEWED,PASS,KEEP,Normal text page. No table detected.
+public_counsel_employee_handbook.pdf,36,text,,,,434,,,,OK,NOT_REVIEWED,PASS,KEEP,Normal text page. No table detected.
+public_counsel_employee_handbook.pdf,37,text,,,,708,,,,OK,NOT_REVIEWED,PASS,KEEP,Normal text page. No table detected.
+public_counsel_employee_handbook.pdf,38,text,,,,812,,,,OK,NOT_REVIEWED,PASS,KEEP,Normal text page. No table detected.
+public_counsel_employee_handbook.pdf,39,text,,,,865,,,,OK,NOT_REVIEWED,PASS,KEEP,Normal text page. No table detected.
+public_counsel_employee_handbook.pdf,40,text,,,,625,,,,OK,NOT_REVIEWED,PASS,KEEP,Normal text page. No table detected.
+remote-work-policy.pdf,1,table,1.0,4.0,3.0,206,12.0,0.0,0.0,OK,POOR,FAIL,EXCLUDE_TABLE,Visual review: source work-arrangement table has severe overlap/truncation between Description and Office Requirement.
+remote-work-policy.pdf,2,text,,,,220,,,,OK,NOT_REVIEWED,PASS,KEEP,Normal text page. No table detected.
+remote-work-policy.pdf,3,text,,,,239,,,,OK,NOT_REVIEWED,PASS,KEEP,Normal text page. No table detected.
+remote-work-policy.pdf,4,text,,,,222,,,,OK,NOT_REVIEWED,PASS,KEEP,Normal text page. No table detected.
+remote-work-policy.pdf,5,text,,,,249,,,,OK,NOT_REVIEWED,PASS,KEEP,Normal text page. No table detected.
+remote-work-policy.pdf,6,table,1.0,6.0,2.0,193,12.0,0.0,0.0,OK,POOR,FAIL,EXCLUDE_TABLE,Visual review: source in-office-days table truncates longer day/requirement values at the right edge.
+remote-work-policy.pdf,7,text,,,,71,,,,OK,NOT_REVIEWED,PASS,KEEP,Normal text page. No table detected.

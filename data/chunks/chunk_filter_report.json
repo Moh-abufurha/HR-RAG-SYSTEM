@@ -1,0 +1,31 @@
+{
+  "original_chunks": 317,
+  "final_chunks": 314,
+  "excluded_chunks": 3,
+  "excluded_details": [
+    {
+      "chunk_id": "acceptable-use-policy__9.1__1",
+      "source": "acceptable-use-policy.pdf",
+      "section_id": "9.1",
+      "section_title": "Approved Storage Locations",
+      "word_count": 9,
+      "reason": "Incomplete standalone content. The section is only an introduction to an excluded unreliable table."
+    },
+    {
+      "chunk_id": "information-security-policy__10.1__1",
+      "source": "information-security-policy.pdf",
+      "section_id": "10.1",
+      "section_title": "Required Training",
+      "word_count": 7,
+      "reason": "Incomplete standalone content. The section is only an introduction to an excluded unreliable table."
+    },
+    {
+      "chunk_id": "public_counsel_employee_handbook__I.A__1",
+      "source": "public_counsel_employee_handbook.pdf",
+      "section_id": "I.A",
+      "section_title": "The Organization",
+      "word_count": 24,
+      "reason": "Low-value template content containing placeholders instead of real HR policy information."
+    }
+  ]
+}
